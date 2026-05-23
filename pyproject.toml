@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaomi-token-agent-demo"
+version = "0.1.0"
+description = "A small multi-agent ETF rotation workflow demo for AI agent evaluation."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Codex Workspace" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+etf-agent = "etf_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
